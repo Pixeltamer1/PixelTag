@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Personal settings
+settings.json
+
+# Signing keys: a leaked private key lets anyone sign as you
+*.pem
+*.key
+pixeltag_private*
+
+# PyInstaller output
+build/
+dist/
+*.spec
